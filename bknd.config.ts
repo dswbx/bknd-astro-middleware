@@ -27,6 +27,12 @@ export default {
          url: env.DB_URL ?? "file:data.db",
       },
    }),
+   onBuilt: async (app) => {
+      app.registerAdminController({
+         adminBasepath: "/admin",
+         assetsPath: "/bknd/",
+      });
+   },
    // an initial config is only applied if the database is empty
    config: {
       data: schema.toJSON(),

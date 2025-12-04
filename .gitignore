@@ -26,3 +26,4 @@ pnpm-debug.log*
 
 # Public uploads
 /public/uploads/*
+/public/bknd
